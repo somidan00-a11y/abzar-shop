@@ -48,3 +48,10 @@ Build in staged increments:
 
 ## Implementation principle
 Do not hard-code business categories, product fields, theme colors, or seller rules into the user interface. Prefer configuration and data-driven modules. Keep the first implementation simple, secure, and extensible; avoid premature complexity.
+
+
+## Hosting and ownership decision
+- The platform must be deployable on infrastructure controlled by the project owner, including a dedicated server or VPS.
+- Avoid hard dependencies on a single proprietary hosting platform.
+- Keep application configuration, database, uploaded media, backups, and deployment documentation portable.
+- Use environment-based configuration and document a repeatable deployment process.
